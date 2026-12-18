@@ -237,10 +237,8 @@ async function transformModule(entryPath: string, entry: TransformEntry, entryDi
     transformed = runTransform(false);
   }
 
-  if (transformed.warnings.length > 0) {
-    for (const warning of transformed.warnings) {
-      consola.warn(warning);
-    }
+  for (const warning of transformed.warnings) {
+    consola.warn(warning);
   }
 
   if (transformed.errors.length > 0) {
