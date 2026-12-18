@@ -291,7 +291,7 @@ describe("obuild", () => {
       expect(
         await readFile(new URL("_chunks/libs/defu.mjs", compressDistDir), "utf8"),
       ).not.toContain("__obuild_source");
-      expect(Buffer.byteLength(undiciChunk)).toBeLessThan(170_000);
+      expect(Buffer.byteLength(undiciChunk)).toBeLessThan(225_000);
 
       const url = `http://localhost:${(server.address() as AddressInfo).port}`;
       const dist = await import(new URL("compress.mjs", compressDistDir).href);

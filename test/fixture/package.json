@@ -17,6 +17,6 @@
   "devDependencies": {
     "defu": "*",
     "pathe": "^2.0.3",
-    "undici": "^8.11.2"
+    "undici": "^8.14.1"
   }
 }
